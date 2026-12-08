@@ -1,0 +1,1 @@
+"""StationeryStop: Layered, SOLID Object-Oriented Billing & Inventory System."""
